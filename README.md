@@ -2,14 +2,14 @@
 
 <div align="center">
 
-[[Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<!-- [[Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [[Page Views Count](https://badges.toozhao.com/badges/01JEK32741TVDMDN4MV5RGZTS0/blue.svg)](.)
 [[Stars](https://img.shields.io/github/stars/QingYuan-L/Awesome-LLM-Watermark?style=flat-square&color=yellow)](.)
-[[Last Commit](https://img.shields.io/github/last-commit/QingYuan-L/Awesome-LLM-Watermark?style=flat-square&color=green)](.)
+[[Last Commit](https://img.shields.io/github/last-commit/QingYuan-L/Awesome-LLM-Watermark?style=flat-square&color=green)](.) -->
 
 **🚀 An UP-TO-DATE collection list for Large Language Model (LLM) Watermark**
 
-[📚 Papers](#llmwatermark) • [⚔️ Attacks](#attackforwatermark) • [🔗 Related Repos](#related-repositories) • [🙏 Acknowledgements](#acknowledgements)
+[📚 Papers](#llmwatermark)  • [🔗 Related Repos](#related-repositories) • [🙏 Acknowledgements](#acknowledgements)
 
 </div>
 
