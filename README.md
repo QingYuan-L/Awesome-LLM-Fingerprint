@@ -1,4 +1,4 @@
-# 🔥 Awesome LLM Watermark
+# 🔥 Awesome LLM Watermark And Fingerprint
 
 <div align="center">
 
@@ -14,6 +14,7 @@
 
 ---
 
+## A. LLM Watermark
 <!-- vscode-markdown-toc -->
 * 1. [🎯 LLM Watermark](#LLMwatermark)
 	* 1.1. [🔤 Token-level watermark](#Token-levelwatermark)
@@ -35,6 +36,8 @@
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
 ---
+
+## B. LLM Fingerprint
 <!-- vscode-markdown-toc -->
 * 1. [🎯 LLM Fingerprint](#LLMFingerprint)
 	<!-- * 1.1. [🔤 Token-level watermark](#Token-levelwatermark) -->
