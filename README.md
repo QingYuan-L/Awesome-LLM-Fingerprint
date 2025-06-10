@@ -267,6 +267,38 @@
 ---
 
 ## B. 🎯 <a name='LLMFingerprint'></a>LLM Fingerprint
+<div align="center">
+
+| 📄 Paper Title | 📅 Date & Publication | 💡 TL;DR | 🔗 Links |
+|----------------|----------------------|-----------|----------|
+| Detecting Stylistic Fingerprints of Large Language Models | 📅 **2025/3/3** | | [📄 arXiv](http://arxiv.org/abs/2503.01659) |
+| LLMs Have Rhythm: Fingerprinting Large Language Models Using Inter-Token Times and Network Traffic Analysis | 📅 **2025/2/27** | | [📄 arXiv](http://arxiv.org/abs/2502.20589) |
+| MergePrint: Merge-Resistant Fingerprints for Robust Black-box Ownership Verification of Large Language Models | 📅 **2025/2/20** | | [📄 arXiv](http://arxiv.org/abs/2410.08604) |
+| Scalable Fingerprinting of Large Language Models | 📅 **2025/2/11** | | [📄 arXiv](http://arxiv.org/abs/2502.07760) · [💻 Code](https://github.com/tatsu-lab/stanford_alpaca?utm_source=catalyzex.com) |
+| LLMmap: Fingerprinting For Large Language Models | 📅 **2025/2/10** | | [📄 arXiv](http://arxiv.org/abs/2407.15847) · [💻 Code](https://github.com/pasquini-dario/LLMmap) |
+| Invisible Traces: Using Hybrid Fingerprinting to identify underlying LLMs in GenAI Apps | 📅 **2025/2/7** | | [📄 arXiv](http://arxiv.org/abs/2501.18712) |
+| FDLLM: A Dedicated Detector for Black-Box LLMs Fingerprinting | 📅 **2025/1/27** | | [📄 arXiv](http://arxiv.org/abs/2501.16029) |
+| HuRef: HUman-REadable Fingerprint for Large Language Models | 📅 **2025/1/7** | | [📄 arXiv](http://arxiv.org/abs/2312.04828) · [💻 Code](https://github.com/lumia-group/huref) |
+| I'm Spartacus, No, I'm Spartacus: Measuring and Understanding LLM Identity Confusion | 📅 **2024/11/16** | | [📄 arXiv](http://arxiv.org/abs/2411.10683) |
+| Have You Merged My Model? On The Robustness of Large Language Model IP Protection Methods Against Model Merging | 📅 **2024/11/4** | | [📄 arXiv](http://arxiv.org/abs/2404.05188) · [💻 Code](https://github.com/thuccslab/mergeguard) |
+| REEF: Representation Encoding Fingerprints for Large Language Models | 📅 **2024/10/18** | | [📄 arXiv](http://arxiv.org/abs/2410.14273) · [💻 Code](https://github.com/AI45Lab/REEF) |
+| UTF:Undertrained Tokens as Fingerprints A Novel Approach to LLM Identification | 📅 **2024/10/16** | | [📄 arXiv](http://arxiv.org/abs/2410.12318) |
+| Large Language Models as Carriers of Hidden Messages | 📅 **2024/9/24** | | [📄 arXiv](http://arxiv.org/abs/2406.02481) · [💻 Code](https://github.com/kubaaa2111/zurek-stegano) |
+| FP-VEC: Fingerprinting Large Language Models via Efficient Vector Addition | 📅 **2024/9/13** | | [📄 arXiv](http://arxiv.org/abs/2409.08846) · [💻 Code](https://github.com/fingerprintvector/FP-VEC) · [🌐 Project](https://fingerprintvector.github.io) |
+| ProFLingo: A Fingerprinting-based Intellectual Property Protection Scheme for Large Language Models | 📅 **2024/9/10** | | [📄 arXiv](http://arxiv.org/abs/2405.02466) · [💻 Code](https://github.com/hengvt/proflingo) |
+| Hide and Seek: Fingerprinting Large Language Models with Evolutionary Learning | 📅 **2024/8/6** | | [📄 arXiv](http://arxiv.org/abs/2408.02871) · [💻 Code](https://github.com/MorpheusAIs/HideNSeek?utm_source=catalyzex.com) |
+| Hey, That's My Model! Introducing Chain & Hash, An LLM Fingerprinting Technique | 📅 **2024/7/17** | | [📄 arXiv](http://arxiv.org/abs/2410.10887) |
+| A Fingerprint for Large Language Models | 📅 **2024/7/1** | | [📄 arXiv](http://arxiv.org/abs/2407.01235) |
+| Leveraging Fuzzy Fingerprints from Large Language Models for Authorship Attribution | 📅 **2024/6/30** | | [📄 IEEE](https://ieeexplore.ieee.org/document/10612177/) |
+| TRAP: Targeted Random Adversarial Prompt Honeypot for Black-Box Identification | 📅 **2024/6/6** | | [📄 arXiv](http://arxiv.org/abs/2402.12991) · [💻 Code](https://github.com/parameterlab/trap) |
+| Your Large Language Models Are Leaving Fingerprints | 📅 **2024/5/22** | | [📄 arXiv](http://arxiv.org/abs/2405.14057) |
+| ManiFPT: Defining and Analyzing Fingerprints of Generative Models | 📅 **2024/2/29** | | [📄 arXiv](http://arxiv.org/abs/2402.10401) |
+| Instructional Fingerprinting of Large Language Models | 🏆 **NAACL 2024** | | [📄 ACL](https://aclanthology.org/2024.naacl-long.180) · [💻 Code](https://github.com/cnut1648/Model-Fingerprint) |
+| LMFingerprints : Visual Explanations of Language Model Embedding Spaces through Layerwise Contextualization Scores | 📅 **2022/6/1** | | [📄 Wiley](https://onlinelibrary.wiley.com/doi/10.1111/cgf.14541) |
+| Fingerprinting Fine-tuned Language Models in the Wild | 🏆 **ACL Findings 2021** | | [📄 ACL](https://aclanthology.org/2021.findings-acl.409) · [💻 Code](https://github.com/LCS2-IIITD/ACL-FFLM) |
+| Learnable Fingerprints for Large Language Models | 📅 **Master's Thesis** | | [📄 Thesis](https://studenttheses.uu.nl/bitstream/handle/20.500.12932/48360/Frenk%20Dragar%20MSc%20Thesis%20-%20Learnable%20Fingerprints%20for%20Large%20Language%20Models.pdf?sequence=1) |
+
+</div>
 
 ---
 
