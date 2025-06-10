@@ -2,15 +2,17 @@
 
 <div align="center">
 
-**🚀 An UP-TO-DATE collection list for Large Language Model (LLM) Watermark**
+**🚀 An UP-TO-DATE collection list for Large Language Model (LLM) Watermark and Fingerprint**
 
-[📚 Papers](#llmwatermark)  • [🔗 Related Repos](#related-repositories) • [🙏 Acknowledgements](#acknowledgements)
+[📚 Papers(Watermark)](#LLMwatermark) • [📚 Papers(Fingerprint)](#LLMFingerprint)  • [🔗 Related Repos](#related-repositories) • [🙏 Acknowledgements](#acknowledgements)
 
 </div>
 
 ---
 
 ## 📖 Table of Contents
+
+---
 
 <!-- vscode-markdown-toc -->
 * 1. [🎯 LLM Watermark](#LLMwatermark)
@@ -32,10 +34,23 @@
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
+---
+<!-- vscode-markdown-toc -->
+* 1. [🎯 LLM Fingerprint](#LLMFingerprint)
+	<!-- * 1.1. [🔤 Token-level watermark](#Token-levelwatermark) -->
+	<!-- * 1.2. [📝 Sentence-level watermark](#Sentence-levelwatermarksentenceembedding-basedwatermark)
+	* 1.3. [🧠 Model-level watermark](#Model-levelwatermark)
+	* 1.4. [🔍 Watermarking detection](#Watermarkingdetection) -->
+
+<!-- vscode-markdown-toc-config
+	numbering=true
+	autoSave=true
+	/vscode-markdown-toc-config -->
+<!-- /vscode-markdown-toc -->
 
 ---
 
-## 1. 🎯 <a name='LLMwatermark'></a>LLM Watermark
+## A. 🎯 <a name='LLMwatermark'></a>LLM Watermark
 
 ### 1.1. 🔤 <a name='Token-levelwatermark'></a>Token-level Watermark
 
@@ -43,7 +58,7 @@
 
 | 📄 Paper Title | 📅 Date & Publication | 💡 TL;DR | 🔗 Links |
 |----------------|----------------------|-----------|----------|
-| A Watermark for Large Language Models | 🏆 **ICML 2023** | Proposes a watermarking framework for proprietary language models by selecting randomized "green" tokens and promoting their use during sampling | [📄 arXiv](http://arxiv.org/abs/2301.10226)<br>[💻 github](https://github.com/jwkirchenbauer/lm-watermarking)|
+| A Watermark for Large Language Models | 🏆 **ICML 2023** | Introduces a method to watermark LLM outputs by softly promoting a pseudorandom "green list" of tokens during generation, enabling robust detection with minimal impact on text quality. | [📄 arXiv](http://arxiv.org/abs/2301.10226)<br>[💻 github](https://github.com/jwkirchenbauer/lm-watermarking)|
 | Publicly-Detectable Watermarking for Language Models | 📅 **2023.10** | Presents a publicly-detectable watermarking scheme where the detection algorithm contains no secret information and is executable by anyone | [📄 arXiv](http://arxiv.org/abs/2310.18491)<br>[💻 github](https://github.com/jfairoze/publicly-detectable-watermark) |
 | An Unforgeable Publicly Verifiable Watermark for Large Language Models | 🏆 **ICLR 2024** | Proposes the first unforgeable publicly verifiable watermark algorithm using separate networks for generation and detection | [📄 OpenReview](https://openreview.net/forum?id=gMLQwKDY3N)<br>[💻 github](https://github.com/THU-BPM/unforgeable_watermark)  |
 | On the Reliability of Watermarks for Large Language Models | 🏆 **ICLR 2024** | Studies the robustness of watermarked text after modification by humans, paraphrasing by non-watermarked LLMs, or mixing into longer documents | [📄 OpenReview](https://openreview.net/forum?id=DEJIDCmWOz) |
@@ -245,6 +260,10 @@
 | SoK: Watermarking for AI-Generated Content | 📅 **2024.11** | Comprehensive systematization of AI-generated content watermarking | [📄 arXiv](https://arxiv.org/pdf/2411.18479) |
 
 </div>
+
+---
+
+## B. 🎯 <a name='LLMFingerprint'></a>LLM Fingerprint
 
 ---
 
