@@ -43,9 +43,9 @@
 
 | 📄 Paper Title | 📅 Date & Publication | 💡 TL;DR | 🔗 Links |
 |----------------|----------------------|-----------|----------|
-| A Watermark for Large Language Models | 🏆 **ICML 2023** | Proposes a watermarking framework for proprietary language models by selecting randomized "green" tokens and promoting their use during sampling | [📄 arXiv](http://arxiv.org/abs/2301.10226) |
-| Publicly-Detectable Watermarking for Language Models | 📅 **2023.10** | Presents a publicly-detectable watermarking scheme where the detection algorithm contains no secret information and is executable by anyone | [📄 arXiv](http://arxiv.org/abs/2310.18491) |
-| An Unforgeable Publicly Verifiable Watermark for Large Language Models | 🏆 **ICLR 2024** | Proposes the first unforgeable publicly verifiable watermark algorithm using separate networks for generation and detection | [📄 OpenReview](https://openreview.net/forum?id=gMLQwKDY3N) |
+| A Watermark for Large Language Models | 🏆 **ICML 2023** | Proposes a watermarking framework for proprietary language models by selecting randomized "green" tokens and promoting their use during sampling | [📄 arXiv](http://arxiv.org/abs/2301.10226)<br>[💻 github](https://github.com/jwkirchenbauer/lm-watermarking)|
+| Publicly-Detectable Watermarking for Language Models | 📅 **2023.10** | Presents a publicly-detectable watermarking scheme where the detection algorithm contains no secret information and is executable by anyone | [📄 arXiv](http://arxiv.org/abs/2310.18491)<br>[💻 github](https://github.com/jfairoze/publicly-detectable-watermark) |
+| An Unforgeable Publicly Verifiable Watermark for Large Language Models | 🏆 **ICLR 2024** | Proposes the first unforgeable publicly verifiable watermark algorithm using separate networks for generation and detection | [📄 OpenReview](https://openreview.net/forum?id=gMLQwKDY3N)<br>[💻 github](https://github.com/THU-BPM/unforgeable_watermark)  |
 | On the Reliability of Watermarks for Large Language Models | 🏆 **ICLR 2024** | Studies the robustness of watermarked text after modification by humans, paraphrasing by non-watermarked LLMs, or mixing into longer documents | [📄 OpenReview](https://openreview.net/forum?id=DEJIDCmWOz) |
 | Improving the Generation Quality of Watermarked Large Language Models via Word Importance Scoring | 📅 **2023.11** | Proposes WIS to improve text quality by estimating token importance and preventing important tokens from being impacted by watermarking | [📄 arXiv](http://arxiv.org/abs/2311.09668) |
 | WatME: Towards Lossless Watermarking Through Lexical Redundancy | 🏆 **ACL 2024** | Leverages linguistic prior knowledge of lexical redundancy in LLM vocabularies to seamlessly integrate watermarks while preserving expressive power | [📄 ACL](https://aclanthology.org/2024.acl-long.496/) |
@@ -250,13 +250,9 @@
 
 ## 🔗 <a name='related-repositories'></a>Related Repositories
 
-<div align="center">
-
-| Repository | Description | Stars |
-|------------|-------------|-------|
-| [🚀 hzy312/Awesome-LLM-Watermark](https://github.com/hzy312/Awesome-LLM-Watermark) | UP-TO-DATE LLM Watermark paper collection | ⭐ |
-| [📚 plll4zzx/Awesome-LLM-Watermark](https://github.com/plll4zzx/Awesome-LLM-Watermark) | An awesome collection list for Large Language Model Watermark | ⭐ |
-| [🔬 zhaojunGUO/Awesome-LLM-Watermark](https://github.com/zhaojunGUO/Awesome-LLM-Watermark) | Awesome LLM Watermark repository | ⭐ |
+* ⭐ [hzy312/Awesome-LLM-Watermark](https://github.com/hzy312/Awesome-LLM-Watermark)
+* ⭐ [plll4zzx/Awesome-LLM-Watermark](https://github.com/plll4zzx/Awesome-LLM-Watermark)
+* ⭐ [zhaojunGUO/Awesome-LLM-Watermark](https://github.com/zhaojunGUO/Awesome-LLM-Watermark)
 
 </div>
 
@@ -279,7 +275,5 @@
 <div align="center">
 
 **⭐ If you find this repository helpful, please consider giving it a star! ⭐**
-
-[Visitor Count](https://komarev.com/ghpvc/?username=awesome-llm-watermark&style=flat-square&color=blue)
 
 </div>
