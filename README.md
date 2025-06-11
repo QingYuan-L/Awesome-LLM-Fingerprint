@@ -296,7 +296,7 @@
 | Instructional Fingerprinting of Large Language Models | 🏆 **NAACL 2024** | | [📄 ACL](https://aclanthology.org/2024.naacl-long.180) · [💻 Code](https://github.com/cnut1648/Model-Fingerprint) |
 | LMFingerprints : Visual Explanations of Language Model Embedding Spaces through Layerwise Contextualization Scores | 📅 **2022/6/1** | | [📄 Wiley](https://onlinelibrary.wiley.com/doi/10.1111/cgf.14541) |
 | Fingerprinting Fine-tuned Language Models in the Wild | 🏆 **ACL Findings 2021** | | [📄 ACL](https://aclanthology.org/2021.findings-acl.409) · [💻 Code](https://github.com/LCS2-IIITD/ACL-FFLM) |
-| Learnable Fingerprints for Large Language Models | 📅 **Master's Thesis** | | [📄 Thesis](https://studenttheses.uu.nl/bitstream/handle/20.500.12932/48360/Frenk%20Dragar%20MSc%20Thesis%20-%20Learnable%20Fingerprints%20for%20Large%20Language%20Models.pdf?sequence=1) |
+<!-- | Learnable Fingerprints for Large Language Models | 📅 **Master's Thesis** | | [📄 Thesis](https://studenttheses.uu.nl/bitstream/handle/20.500.12932/48360/Frenk%20Dragar%20MSc%20Thesis%20-%20Learnable%20Fingerprints%20for%20Large%20Language%20Models.pdf?sequence=1) | -->
 
 </div>
 
