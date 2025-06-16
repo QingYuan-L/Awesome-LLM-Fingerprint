@@ -80,6 +80,68 @@
 
 ## 3. 🎭 <a name='CommonAttackMethods'></a>Common Attack Methods
 
+### 3.1 🔧 Model-level Attacks
+
+| 🎯 Attack Method | 📝 Description | 🛡️ Target Fingerprint Type |
+|------------------|-----------------|---------------------------|
+| **Fine-tuning** | Further training the model on domain-specific data to alter output patterns | Text Feature, Secret Q&A |
+| **Model Merging** | Combining multiple models to dilute individual fingerprints | All types |
+| **Quantization** | Reducing model precision to alter internal representations | Internal Feature, Secret Q&A |
+| **Pruning** | Removing model parameters to change behavioral patterns | Internal Feature, Secret Q&A |
+| **Knowledge Distillation** | Training a new model to mimic the fingerprinted model's behavior | All types |
+| **Parameter Noise Injection** | Adding random noise to model weights | Internal Feature, Secret Q&A |
+
+### 3.2 📝 Prompt-level Attacks
+
+| 🎯 Attack Method | 📝 Description | 🛡️ Target Fingerprint Type |
+|------------------|-----------------|---------------------------|
+| **Meta-prompting** | Adding instructional prefixes to change response style | Text Feature, Secret Q&A |
+| **Role-playing Prompts** | Instructing the model to act as different personas | Text Feature |
+| **Style Transfer Prompts** | Explicitly requesting specific writing styles or formats | Text Feature |
+| **System Prompt Injection** | Modifying system-level instructions when accessible | Secret Q&A |
+| **Chain-of-Thought Manipulation** | Forcing different reasoning patterns | Text Feature |
+| **Few-shot Learning Prompts** | Providing examples to guide output style | Text Feature |
+
+### 3.3 🔄 Post-processing Attacks
+
+| 🎯 Attack Method | 📝 Description | 🛡️ Target Fingerprint Type |
+|------------------|-----------------|---------------------------|
+| **Paraphrasing** | Rewriting generated text while preserving meaning | Text Feature |
+| **Translation Back-translation** | Translating to another language and back | Text Feature |
+| **Synonym Substitution** | Replacing words with synonyms | Text Feature |
+| **Grammar/Style Polishing** | Using grammar checkers or style editors | Text Feature |
+| **Text Summarization** | Condensing the generated content | Text Feature |
+| **Format Conversion** | Changing text structure (e.g., bullets to paragraphs) | Text Feature |
+
+### 3.4 🎲 Sampling Strategy Attacks
+
+| 🎯 Attack Method | 📝 Description | 🛡️ Target Fingerprint Type |
+|------------------|-----------------|---------------------------|
+| **Temperature Manipulation** | Adjusting randomness in text generation | Text Feature, Timing |
+| **Top-k/Top-p Sampling** | Modifying token selection strategies | Text Feature |
+| **Repetition Penalty** | Altering repetition control parameters | Text Feature |
+| **Beam Search Variation** | Using different search strategies | Text Feature |
+| **Multi-sampling & Selection** | Generating multiple outputs and selecting the best | Text Feature |
+
+### 3.5 🕰️ Temporal & Behavioral Attacks
+
+| 🎯 Attack Method | 📝 Description | 🛡️ Target Fingerprint Type |
+|------------------|-----------------|---------------------------|
+| **Response Timing Manipulation** | Artificially delaying or batching responses | Timing-based |
+| **Request Pattern Obfuscation** | Mixing target queries with noise queries | Active Fingerprinting |
+| **Context Length Variation** | Varying input length to affect processing patterns | Text Feature, Timing |
+| **Multi-turn Conversation** | Embedding queries within longer conversations | Secret Q&A |
+
+### 3.6 🎭 Operational Attacks
+
+| 🎯 Attack Method | 📝 Description | 🛡️ Target Fingerprint Type |
+|------------------|-----------------|---------------------------|
+| **Adversarial Prompt Generation** | Using automated tools to find fingerprint-breaking prompts | Secret Q&A |
+| **Ensemble Output Mixing** | Combining outputs from multiple models | All types |
+| **Human-AI Collaboration** | Mixing AI output with human writing | Text Feature |
+| **Multi-model Workflow** | Using different models for different parts of the task | All types |
+| **Content Laundering** | Publishing AI content through multiple transformation steps | Text Feature |
+
 *This section is under development. It will include various attack methods against LLM fingerprinting techniques.*
 
 ## 4. 📊 <a name='RelatedSurvey'></a>Related Survey
