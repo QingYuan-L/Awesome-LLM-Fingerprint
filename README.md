@@ -7,6 +7,7 @@
 [📚 Papers(Fingerprint)](#LLMFingerprint)  • [🔗 Related Repos](#related-repositories) • [🙏 Acknowledgements](#acknowledgements)
 
 </div>
+
 ---
 
 ## 📖 Table of Contents
@@ -21,26 +22,32 @@
 	* 2.2. [🔍 Other Methods](#OtherWhiteboxMethods)
 * 3. [🎭 Common Attack Methods](#CommonAttackMethods)
 
-## 1. 🔍 Black-box Methods {#BlackboxMethods}
+## 1. 🔍 <a name='BlackboxMethods'></a>Black-box Methods
+<div align="center">
 
-### 1.1 🔤 Text Feature Analysis {#TextFeatureAnalysis}
+### 1.1 🔤 <a name='TextFeatureAnalysis'></a>Text Feature Analysis
+<div align="center">
 
-### 1.2 📝 Secret Q&A Injection {#SecretQAInjection}
+### 1.2 📝 <a name='SecretQAInjection'></a>Secret Q&A Injection
+<div align="center">
 
-### 1.3 🧠 Other Methods {#OtherBlackboxMethods}
+### 1.3 🧠 <a name='OtherBlackboxMethods'></a>Other Methods
+<div align="center">
 
-## 2. 🕵️ White-box Methods {#WhiteboxMethods}
+## 2. 🕵️ <a name='WhiteboxMethods'></a>White-box Methods
+<div align="center">
 
-### 2.1 🛡️ Internal Feature Representation Comparison {#InternalFeatureComparison}
+### 2.1 🛡️ <a name='InternalFeatureComparison'></a>Internal Feature Representation Comparison
+<div align="center">
 
-### 2.2 🔍 Other Methods {#OtherWhiteboxMethods}
+### 2.2 🔍 <a name='OtherWhiteboxMethods'></a>Other Methods
+<div align="center">
 
-## 3. 🎭 Common Attack Methods {#CommonAttackMethods}
+## 3. 🎭 <a name='CommonAttackMethods'></a>Common Attack Methods
+<div align="center">
 
 ---
 
-## 🎯 <a name='BlackboxMethods'></a>BlackboxMethods
-<div align="center">
 
 | 📄 Paper Title | 📅 Date & Publication | 💡 TL;DR | 🔗 Links |
 |----------------|----------------------|-----------|----------|
