@@ -9,23 +9,17 @@
 </div>
 ---
 
-
-
----
-
 ## 📖 Table of Contents
 
----
-
-## LLM Watermark
+## LLM Fingerprint
 <!-- vscode-markdown-toc -->
 * 1. [🔍 黑盒方法](#LLMwatermark)
-	* 1.1. [🔤 ](#Token-levelwatermark)
-	* 1.2. [📝 基于大模型语法习惯的方法](#Sentence-levelwatermarksentenceembedding-basedwatermark)
-	* 1.3. [🧠 基于关键问答触发的方法](#Model-levelwatermark)
-	* 1.4. [🔍 其他方法](#Watermarkingdetection)
+	* 1.1. [🔤 针对文本的特征分析方案](#Token-levelwatermark)
+	* 1.2. [📝 植入秘密问答方案](#Sentence-levelwatermarksentenceembedding-basedwatermark)
+	* 1.3. [🧠 其他方法](#Model-levelwatermark)
 * 2. [🕵️ 白盒方法](#Attackforwatermark)
-	* 2.1. [🛡️ 增加额外组件](#Watermarkstealing)
+	* 2.1. [🛡️ 比较数据的内部特征表示](#Watermarkstealing)
+	* 2.2. [🔍 其他方法](#o)
 * 3. [🎭 常用攻击方法介绍](#Multi-bitwatermark)
 <!-- * 4. [⚖️ Unbiased watermark](#Unbiasedwatermark)
 * 5. [📊 Analysis of LLM watermark](#AnalysisofLLMwatermark)
@@ -36,6 +30,32 @@
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
 
+
+<!-- vscode-markdown-toc -->
+* 1. [🔍 Black-box Methods / 黑盒方法](#BlackboxMethods)
+	* 1.1. [🔤 Text Feature Analysis / 基于文本特征的分析方法](#TextFeatureAnalysis)
+	* 1.2. [📝 Secret Q&A Injection / 秘密问答植入方案](#SecretQAInjection)
+	* 1.3. [🧠 Other Methods / 其他方法](#OtherBlackboxMethods)
+* 2. [🕵️ White-box Methods / 白盒方法](#WhiteboxMethods)
+	* 2.1. [🛡️ Internal Feature Representation Comparison / 内部特征表示对比](#InternalFeatureComparison)
+	* 2.2. [🔍 Other Methods / 其他方法](#OtherWhiteboxMethods)
+* 3. [🎭 Common Attack Methods / 常见攻击方法介绍](#CommonAttackMethods)
+
+## 1. 🔍 Black-box Methods / 黑盒方法 {#BlackboxMethods}
+
+### 1.1 🔤 Text Feature Analysis / 基于文本特征的分析方法 {#TextFeatureAnalysis}
+
+### 1.2 📝 Secret Q&A Injection / 秘密问答植入方案 {#SecretQAInjection}
+
+### 1.3 🧠 Other Methods / 其他方法 {#OtherBlackboxMethods}
+
+## 2. 🕵️ White-box Methods / 白盒方法 {#WhiteboxMethods}
+
+### 2.1 🛡️ Internal Feature Representation Comparison / 内部特征表示对比 {#InternalFeatureComparison}
+
+### 2.2 🔍 Other Methods / 其他方法 {#OtherWhiteboxMethods}
+
+## 3. 🎭 Common Attack Methods / 常见攻击方法介绍 {#CommonAttackMethods}
 
 
 ## 🎯 <a name='LLMFingerprint'></a>LLM Fingerprint
