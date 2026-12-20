@@ -67,6 +67,7 @@
 | LLMs Have Rhythm: Fingerprinting Large Language Models Using Inter-Token Times and Network Traffic Analysis | 🏆 **IEEE Open J. Commun. Soc 2025** | LLMs generate text with a unique 'rhythm' (Inter-Token Times), which can be detected in network traffic to identify the specific model being used, even when the traffic is encrypted. | [📄 arXiv](http://arxiv.org/abs/2502.20589) |
 | HuRef: HUman-REadable Fingerprint for Large Language Models | 🏆 **NIPS 2024** | HuRef creates a human-readable image fingerprint for LLMs by leveraging the stable direction of model parameters, made robust through mathematically derived invariant terms and secured by Zero-Knowledge Proofs, to identify a model's origin without exposing its weights. | [📄 arXiv](http://arxiv.org/abs/2312.04828) · [💻 Code](https://github.com/lumia-group/huref) |
 | A Fingerprint for Large Language Models | 📅 **2024/7/1** | The logits output of any LLM is confined to a unique, high-dimensional vector subspace defined by its final linear layer, which can be used as a robust, black-box fingerprint for ownership verification. | [📄 arXiv](http://arxiv.org/abs/2407.01235) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | - | [remyndai.com](https://remyndai.com) |
 
 ## 2. 🕵️ <a name='WhiteboxMethods'></a>White-box Methods
 
